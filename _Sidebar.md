@@ -1,11 +1,11 @@
-## 🔷 [Home](https://github.com/1frogmaster98/FrogBot/wiki)
+### 🔷 [Home](https://github.com/1frogmaster98/FrogBot/wiki)
 
-## ▶ [Getting Started](https://github.com/1frogmaster98/FrogBot/wiki/Getting-Started)
+### ▶ [Getting Started](https://github.com/1frogmaster98/FrogBot/wiki/Getting-Started)
 
-## 🔧 [Setup Guide](https://github.com/1frogmaster98/FrogBot/wiki/Setup-Guide)
+### 🔧 [Setup Guide](https://github.com/1frogmaster98/FrogBot/wiki/Setup-Guide)
 
-## 📔 [Command Reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference)
+### 📔 [Command Reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference)
 
-## ⁉ [Support](https://discord.gg/KebEUet)
+### ⁉ [Support](https://discord.gg/KebEUet)
 
-## 🌐 [Website](https://frogmaster.xyz/home)
+### 🌐 [Website](https://frogmaster.xyz/home)
