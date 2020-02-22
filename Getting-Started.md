@@ -8,7 +8,7 @@ No guild should ever need more than 50 bots. Any servers that add FrogBot and ar
 
 **• Time to Read**
 
-You should be able to figure out a majority of the bot without having to dive deep into this wiki, but it is recommended that you follow the setup guide.
+You should be able to figure out a majority of the bot without having to dive deep into this wiki, but it is recommended that you follow the [setup guide](https://github.com/1frogmaster98/FrogBot/wiki/Setup-Guide).
 
 ## Adding FrogBot
 
