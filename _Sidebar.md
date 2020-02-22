@@ -8,4 +8,4 @@
 
 ### ⁉ [Support](https://discord.gg/KebEUet)
 
-### 🌐 [Website](https://frogmaster.xyz/home)
+### 🌐 [Website](https://discordfrogbot.xyz)
