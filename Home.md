@@ -1,0 +1,41 @@
+FrogBot: A multipurpose Discord bot.
+
+# ○ Purpose
+
+FrogBot was designed as a project to replace a bot that went south when the developer became full of himself. Large Discord bots have a habit of doing that if no one can keep them in check. Therefore I made a Discord bot to replace that one. This one is intended to be your all in one bot.
+
+# ○ Features
+
+### • Full Customization
+
+FrogBot focuses on allowing you to have as many features as you would like your way. You never need to be stuck with how the bot operates. Don't like how the welcome message sends? Change it! Want to use embeds? Use them! Want to change the auto-delete links message? Do it!
+
+Lots of tags for you to choose from to set everything up exactly how you'd like it!
+
+### • Moderation
+
+Classics like `kick`, `ban`, `mute`, and others can be found here.
+
+Easy to understand commands. No flags or other nonsense. Just `kick [@mention or ID] <reason>`.
+
+Auto-moderation like deleting links is available to you as well.
+
+### • Fully Featured Log System
+
+Log almost every action in your guild. Moderation actions, unbans, role modifications, server modifications, channel updates, user updates, message updates, and much much more.
+
+Edit any moderation actions later with the `reason` command.
+
+### • Level Ups
+
+Keep up to date with who's active in your server with a leaderboard. If you don't want it, or would rather it send to a certain channel, set it. The bot is fully customizable to your liking.
+
+### • Tiered Commands
+
+Most bots allow commands via permissions. If someone has `KICK_MEMBERS` then they can use the `kick` command. I didn't like that; I gave you options. If you want your moderations to be able to moderate without needing more permissions, simply set the `modRole`.
+
+Some commands are even higher up, like setting guild settings, if you want to give someone access set the `adminRole`.
+
+### • Unique Commands
+
+Due to the nature of the bot, I get lots of requests for certain very specific features. Most bot developers would not go out of their way to make a command to suit something that only your guild may use, I will (within reason). Some good examples are the `drop` command, and the `embed` command. `Drop` calculates the actual percentage change to get a certain drop whenever a game provides you the chances. The `embed` command is a embed generator built to make posting embeds super easy, not to mention there is a `embed edit` feature.
