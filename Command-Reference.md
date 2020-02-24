@@ -62,6 +62,8 @@
 
 `.config` - Sends the guild settings, see SETUP. REQUIRED PERMISSIONS - `MANAGE_ROLES`
 
+`.hide [#channel]` - Hides a channel from a specified role.
+
 `.kick [ID or @mention] <reason>` - Kicks a user by ID or mention with reason! REQUIRED PERMISSIONS - `KICK_MEMBERS`
 
 `.lock` - Locks a channel by changing the @everyone permissions to not be able to send! REQUIRED PERMISSIONS - `MANAGE_CHANNELS`
@@ -69,6 +71,8 @@
 `.mute [@mention]` - Mutes a mentioned user by adding the newly created muted role. REQUIRED PERMISSIONS - `MANAGE_ROLES`
 
 `.reason [case number] [new reason]` - Adjust your case logs after you performed an action!
+
+`.show [#channel]` - Shows a channel to a specified role.
 
 `.space` - Adds a huge space to help clear chat. Very useful if you are unable to clear due to 2 week limit! Aliases - spacer REQUIRED PERMISSIONS - `MANAGE_MESSAGES`
 
