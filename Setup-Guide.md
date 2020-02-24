@@ -36,7 +36,7 @@ When you first invite the bot, you should run the following commands to set up t
 
 > `discordLinkMessage`: "$mention$, you aren't allowed to post invite links!"
 
-Capitalization MATTERS, let me repeat, CAPITALIZATION MATTERS. Do not mention any roles! This is so that you can have two roles with mod and Mod, enabling advanced settings, or so that you can have the prefix be preFIX, making it really hard for people to guess it. It's just more customization for guild owners.
+Capitalization MATTERS, let me repeat, CAPITALIZATION MATTERS. Do not mention any roles! This is so that you can have two roles with mod and Mod, enabling advanced settings. It's just more customization for guild owners.
 
 To set any of these so that your channels start working, use the `set` command.
 
