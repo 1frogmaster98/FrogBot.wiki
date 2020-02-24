@@ -56,9 +56,9 @@ To set any of these so that your channels start working, use the `set` command.
 
 ### • How to Setup the Mod and Admin Roles
 
-`set adminRole [mention channel]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your admin certain permissions to override this entirely.
+`set adminRole [mention role]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your admin certain permissions to override this entirely.
 
-`set modRole [mention channel]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your moderator certain permissions to override this entirely.
+`set modRole [mention role]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your moderator certain permissions to override this entirely.
 
 ### • How to Setup a Welcome Message
 
