@@ -98,6 +98,12 @@ To set any of these so that your channels start working, use the `set` command.
 
 `$guild$` - Prints the guild name.
 
+### • How to Make New Members Agree to Your Rules
+
+`.set rules` - Walks you through the process of setting up this feature.
+
+You will set what channel to watch, what role to give, and what message to watch for. This gives you full customization over this feature!
+
 ### • How to Disable or Set a Rankup Channel
 
 `set rankupChannel [mention channel]` - Sends all level up messages to this channel. Use none for no message, or reply to have it automatically reply to the message that caused the rankup.
