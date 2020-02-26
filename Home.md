@@ -12,6 +12,10 @@ FrogBot focuses on allowing you to have as many features as you would like your 
 
 Lots of tags for you to choose from to set everything up exactly how you'd like it!
 
+### • Music
+
+Another bot that plays music so that you can lower the total amount of bots that you need.
+
 ### • Moderation
 
 Classics like `kick`, `ban`, `mute`, and others can be found here.
