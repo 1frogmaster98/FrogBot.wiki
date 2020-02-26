@@ -54,8 +54,6 @@
 
 ## • Music
 
-## • Mod
-
 ### ○ Usable by Anyone
 
 `play [name or url]` - Plays a music track by either searching for it, or following a link.
@@ -81,6 +79,8 @@
 `loop` - Loops either a single song, or an entire playlist.
 
 `nowplaying` - Shows what is currently playing, try `np`.
+
+## • Mod
 
 ### ○ Commands Requiring the "Moderator" Role in your Guild or Certain Permissions
 
