@@ -52,6 +52,24 @@
 
 `.thumbsup` - Sends a line version of thumbs up!
 
+`.coinflip` - Flips a coin.
+
+`.cry` - Cries in Anime.
+
+`.dance` - Dances in Anime.
+
+`.insult <@mention>` - Insult someone... in Anime.
+
+`.laugh` - Laugh... in Anime...
+
+`.punch <@mention>` - Punches someone... getting the trick?
+
+`.reverse` - REVERSE CARD!
+
+`.slap <@mention>` - Slaps someone... ANIME STYLE!
+
+`.suicide` - Kills yourself.
+
 ## • Music
 
 ### ○ Usable by Anyone
