@@ -143,3 +143,9 @@ By default the bot will not remove links, set to true to have the bot remove the
 `$id$` - Prints the ID of the user.
 
 `$guild$` - Prints the guild name.
+
+### • How to Block Newly Created Discord Accounts
+
+This is off by default, if you want to enable it, simply run the command and follow the prompts! It will log it to your mod-log if you have it enabled.
+
+`set newuser` - Turn off and on this feature.
