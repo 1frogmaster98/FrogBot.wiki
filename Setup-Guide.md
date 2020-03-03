@@ -182,4 +182,4 @@ There are a ton of tags that you can use! Here is the list, feel free to use the
 
 `$delete$` - Deletes the command that was sent so that it's only the bot's response.
 
-Looking for more tags that you can use? Ask away in the [Discord](https://frogmaster.xyz/FrogBot_Support)!
+Looking for more tags that you can use? Ask away in the [Discord](https://frogmaster.xyz/FrogBotSupport)!
