@@ -31,3 +31,9 @@ This is off by default, if you want to enable it, simply run the command and fol
 This is off by default. This simply checks the users in your discord whenever there is a message, and it renames anyone with cuss words. If you are getting a lot of false positives feel free to join the Discord, or message the bot directly to open a ticket!
 
 `set rename` - Toggles this feature.
+
+### • Block Cuss Words
+
+This is off by default. This will block any cuss words that a user may send and log it.
+
+`set blacklist` - Toggles this feature.
