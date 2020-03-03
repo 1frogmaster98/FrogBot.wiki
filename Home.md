@@ -16,6 +16,14 @@ Lots of tags for you to choose from to set everything up exactly how you'd like 
 
 Another bot that plays music so that you can lower the total amount of bots that you need.
 
+### • Custom Commands!
+
+Do we not have the commands you're looking for? Feel free to add your own!
+
+`custom` is the command you're looking for! It'll walk you through the process of setting new commands up!
+
+There are plenty of tags to try out and use too!
+
 ### • Moderation
 
 Classics like `kick`, `ban`, `mute`, and others can be found here.
