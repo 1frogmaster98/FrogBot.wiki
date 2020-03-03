@@ -24,6 +24,8 @@ Do we not have the commands you're looking for? Feel free to add your own!
 
 There are plenty of tags to try out and use too!
 
+[Check the guide on how to set them up!](https://github.com/1frogmaster98/FrogBot/wiki/Setup-Guide#-custom-commands)
+
 ### • Moderation
 
 Classics like `kick`, `ban`, `mute`, and others can be found here.
