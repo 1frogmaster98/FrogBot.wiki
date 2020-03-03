@@ -149,3 +149,37 @@ By default the bot will not remove links, set to true to have the bot remove the
 This is off by default, if you want to enable it, simply run the command and follow the prompts! It will log it to your mod-log if you have it enabled.
 
 `set newuser` - Turn off and on this feature.
+
+### • Custom Commands
+
+The only custom command by default is `ayy`. Feel free to remove or add new ones!
+
+`custom` - The only command you need to know, it'll walk you through the process of setup.
+
+There are a ton of tags that you can use! Here is the list, feel free to use these anywhere!
+
+`$user$` - Prints the username of the person who used the command.
+
+`$count$` - Prints the member count of the server.
+
+`$mention$` - Mentions the user who sent the message.
+
+`$id$` - Prints the ID of the user who sent the message.
+
+`$guild$` - Prints the guild name.
+
+`$args$` - Prints all the arguments after the command.
+
+`$arg0$` - Prints only the FIRST argument after the command.
+
+`$arg1$` - Prints only the SECOND argument after the command.
+
+`$arg2$` - Prints only the THIRD argument after the command.
+
+`$arg3$` - Prints only the FOURTH argument after the command.
+
+`$arg4$` - Prints only the FIFTH argument after the command.
+
+`$delete$` - Deletes the command that was sent so that it's only the bot's response.
+
+Looking for more tags that you can use? Ask away in the [Discord](https://frogmaster.xyz/FrogBot_Support)!
