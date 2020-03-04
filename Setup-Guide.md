@@ -36,37 +36,27 @@ When you first invite the bot, you should run the following commands to set up t
 
 > `discordLinkMessage`: "$mention$, you aren't allowed to post invite links!"
 
-Capitalization MATTERS, let me repeat, CAPITALIZATION MATTERS. Do not mention any roles! This is so that you can have two roles with mod and Mod, enabling advanced settings. It's just more customization for guild owners.
-
 To set any of these so that your channels start working, use the `set` command.
 
-> Example: `set adminRole admin` - This will set your admin role to be exactly admin. DO NOT @MENTION the role. It will search your roles for it.
+> Example: `set admin`
 
 ### • How to Set the Prefix
 
-`set prefix [new prefix]` - You can have a complicated prefix with capitals or just a symbol. Your choice.
+`set prefix` - You can have a complicated prefix with capitals or just a symbol. Your choice.
 
 ### • How to Setup Logs
 
-`set modLogChannel [mention channel]` - Tracks moderation actions, creates a case, and allows editing.
-
-`set msgLogChannel [mention channel]` - Tracks individually deleted messages, attempts to pull from the audit log to include who delete whose message. Also tracks mass deletions with `clean`.
-
-`set serverLogChannel [mention channel]` - Tracks changes to your Discord Guild, as well as log guild member updates, leaving members, message edits, bulk deletions (only if using .clean), role creations, edits, deletions, and much much more!
+`set logs` - Walks you through the process.
 
 ### • How to Setup the Mod and Admin Roles
 
-`set adminRole [mention role]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your admin certain permissions to override this entirely.
+`set admin` - Walks you through the process.
 
-`set modRole [mention role]`  - Check the [command reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference) for what commands require what roles. You can also just give your moderator certain permissions to override this entirely.
+`set mod` - Walks you through the process.
 
 ### • How to Setup a Welcome Message
 
-`set welcomeChannel [mention channel]` - Sets the welcome message to this channel.
-
-`setjoin [message]` - You can include new lines, spaces, formatting, and everything else.
-
-`joinembed` - Walks you through the Embed Generator to set your welcome message!
+`set welcome` - Walks you through the process.
 
 **Tags you can use in your welcome message include:**
 
@@ -82,9 +72,7 @@ To set any of these so that your channels start working, use the `set` command.
 
 ### • How to Setup a Goodbye Message
 
-`set goodbyeChannel [mention channel]` - Sets the goodbye message to this channel.
-
-`set goodbyeMessage [message]` - You can include new lines, spaces, formatting, and everything else.
+`set goodbye` - Walks you through the process.
 
 **Tags you can use in your goodbye message include:**
 
@@ -106,9 +94,7 @@ You will set what channel to watch, what role to give, and what message to watch
 
 ### • How to Disable or Set a Rankup Channel
 
-`set rankupChannel [mention channel]` - Sends all level up messages to this channel. Use none for no message, or reply to have it automatically reply to the message that caused the rankup.
-
-`set rankupMessage [message]` - Set a personal message for rankup!
+`set rankup` - Walks you through the process.
 
 **Tags you can use in your rankup message include:**
 
