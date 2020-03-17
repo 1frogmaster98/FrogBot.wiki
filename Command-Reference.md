@@ -6,7 +6,7 @@
 
 ### ○ Usable by Anyone
 
-`.help <command>` - Sends a list of commands to your PMs, or sends information specific about a command!
+`.help` - Shows the help menu.
 
 `.drop` - A drop rate calculator for any game that provides the percent! Aliases - droprate, chance, drops
 
