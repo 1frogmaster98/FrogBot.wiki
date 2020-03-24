@@ -136,11 +136,7 @@
 
 `.givepoints [@mention] [amount]` - Adds points to a user on the scoreboard. Try givepoints @mention -[points] to remove points or correct a mistake. REQUIRED PERMISSIONS - `ADMINISTRATOR`
 
-`.set [setting] [parameter]` - Sets your specifc guild settings, see SETUP. REQUIRED PERMISSIONS - `ADMINISTRATOR`
-
-`.setjoin [message]` - Sets the welcome message! REQUIRED PERMISSIONS - `ADMINISTRATOR`
-
-`.joinembed` - Starts the embed generator for a welcome message! REQUIRED PERMISSIONS - `ADMINISTRATOR`
+`.set <setting>` - Sets your specifc guild settings. REQUIRED PERMISSIONS - `ADMINISTRATOR`
 
 `.say [text]` - The bot responds with whatever you just said, you talk through the bot! REQUIRED PERMISSIONS - `ADMINISTRATOR`
 
