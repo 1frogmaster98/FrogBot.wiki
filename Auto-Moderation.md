@@ -2,9 +2,7 @@
 
 ### • Block Discord Invite Links
 
-`set discordLinks [true/false]` - Sets the bot to actively delete and log them or not.
-
-`set discordLinkMessage [message]` - Sets the invite link message. Try none to have the bot not respond at all, rather just delete the message.
+`set links` - Walks you through the process of setting up the moderation.
 
 By default the bot will not remove links, set to true to have the bot remove them. This will ignore all members with your set `modRole` or `adminRole` as well as anyone who has the Administrator permission.
 
