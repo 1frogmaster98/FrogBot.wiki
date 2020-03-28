@@ -8,6 +8,12 @@
 
 `.help` - Shows the help menu.
 
+`.balance` - Shows your balance through the currency system. Aliases - wallet
+
+`.buy` - Buy an item from the `.shop`.
+
+`.color` - Check the bots color pallet.
+
 `.drop` - A drop rate calculator for any game that provides the percent! Aliases - droprate, chance, drops
 
 `.join` - Sends the invite link.
@@ -22,17 +28,27 @@
 
 `.premium` - Tests to see if your guild has Premium activated or not!
 
-`.rank` - Shows your rank and total xp!
+`.rank <user>` - Shows your rank or another's and total xp!
 
 `.userinfo [Mention or ID]` - Shows information about a user!
 
 `.guildinfo <id>` - Shows information about a guild the bot is in!
+
+`.remind [time -d -h -m] [reminder]` - Set a reminder!
+
+`.shop` - Check what's in the currency shop per guild!
+
+`.stats` - See how the bot is doing!
+
+`.suggest` - Make suggestions for the bot developer!
 
 ## • Fun
 
 ### ○ Usable by Anyone
 
 `.avatar <@users>` - Shows the avatar of yourself or multiple others!
+
+`.debhee` - hee hee
 
 `.goodjob <@users>` - Sends good job to @users! Aliases - gj
 
@@ -104,6 +120,8 @@
 
 `.ban [ID or @mention] <reason>` - Bans a user by ID or mention with reason! REQUIRED PERMISSIONS - `BAN_MEMBERS`
 
+`.checkroles` - Check what roles will be given at what ranks. Aliases - roles, check
+
 `.clean [# of message <= 100]` - Cleans up to 100 messages! Aliases - clear REQUIRED PERMISSIONS - `MANAGE_MESSAGES`
 
 `.config` - Sends the guild settings, see SETUP. REQUIRED PERMISSIONS - `MANAGE_ROLES`
@@ -132,6 +150,8 @@
 
 ### ○ Commands Requiring the "Admin" Role in your Guild or Certain Permissions
 
+`.custom` - Make custom commands!
+
 `.embed <edit>` - Starts up the embed generator! REQUIRED PERMISSIONS - `ADMINISTRATOR`
 
 `.givepoints [@mention] [amount]` - Adds points to a user on the scoreboard. Try givepoints @mention -[points] to remove points or correct a mistake. REQUIRED PERMISSIONS - `ADMINISTRATOR`
@@ -144,11 +164,19 @@
 
 ### ○ Commands for Only Myself, You Can View Them Though ;)
 
+`.block` - Blacklist a guild.
+
+`.close` - Closes a ticket from our side.
+
 `.eval` - Google it.
 
 `.guilds` - Lists the guilds the bot is in.
 
 `.load` - Loads a new command.
+
+`.mass` - Prevents a guild from getting the update mail.
+
+`.or` - Overwrite guild settings.
 
 `.reload` - Reloads an edited command.
 
@@ -164,4 +192,4 @@
 
 `.unload` - Unloads a command. if only it worked! Lol
 
-`.whitelist` - Lists the whitelisted servers.
+~~`.whitelist` - Lists the whitelisted servers.~~
