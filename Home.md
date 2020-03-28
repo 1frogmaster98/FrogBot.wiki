@@ -52,6 +52,10 @@ Keep up to date with who's active in your server with a leaderboard. If you don'
 
 With the system, you can add roles to! No limits!
 
+### • Currency System
+
+By request I added a currency system! This system allows you to `.give` users a currency of your choice, that they can spend in the `.shop`. Feel free to try it out!
+
 ### • Tiered Commands
 
 Most bots allow commands via permissions. If someone has `KICK_MEMBERS` then they can use the `kick` command. I didn't like that; I gave you options. If you want your moderations to be able to moderate without needing more permissions, simply set the `modRole`.
