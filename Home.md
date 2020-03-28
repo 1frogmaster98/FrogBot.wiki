@@ -6,6 +6,12 @@ FrogBot was designed as a project to replace a bot that went south when the deve
 
 # ○ Features
 
+### • A Friendly Team
+
+I want everyone to get what they want out of this bot. When you add it, you can expect to have the best support out of any bot out there! Simply private message the bot to open up a ticket directly with the staff team, or join the Discord to chat with others about features.
+
+Have a suggestion? Awesome! I love to hear them. `.suggest` them anytime you'd like!
+
 ### • Full Customization
 
 FrogBot focuses on allowing you to have as many features as you would like your way. You never need to be stuck with how the bot operates. Don't like how the welcome message sends? Change it! Want to use embeds? Use them! Want to change the auto-delete links message? Do it!
@@ -42,7 +48,9 @@ Edit any moderation actions later with the `reason` command.
 
 ### • Level Ups
 
-Keep up to date with who's active in your server with a leaderboard. If you don't want it, or would rather it send to a certain channel, set it. The bot is fully customizable to your liking.
+Keep up to date with who's active in your server with a leaderboard. If you don't want it, or would rather it send to a certain channel, set it. The bot is fully customizable to your liking. Only want to send messages when a role is granted? Do it!
+
+With the system, you can add roles to! No limits!
 
 ### • Tiered Commands
 
