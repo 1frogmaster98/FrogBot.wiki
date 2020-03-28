@@ -110,7 +110,7 @@ You will set what channel to watch, what role to give, and what message to watch
 
 `$level$` - Prints the level achieved.
 
-### • Custom Commands
+### • How to create Custom Commands
 
 The only custom command by default is `ayy`. Feel free to remove or add new ones!
 
@@ -143,3 +143,7 @@ There are a ton of tags that you can use! Here is the list, feel free to use the
 `$delete$` - Deletes the command that was sent so that it's only the bot's response.
 
 Looking for more tags that you can use? Ask away in the [Discord](https://frogmaster.xyz/FrogBotSupport)!
+
+### • How to Setup the Currency System
+
+`set currency` will walk you through the process. You will need to choose what your currency name is, as well as where to post purchase receipts. Once those are finished, feel free to start adding things to the shop!
