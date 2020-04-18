@@ -18,10 +18,6 @@ FrogBot focuses on allowing you to have as many features as you would like your 
 
 Lots of tags for you to choose from to set everything up exactly how you'd like it!
 
-### • Music
-
-Another bot that plays music so that you can lower the total amount of bots that you need.
-
 ### • Custom Commands!
 
 Do we not have the commands you're looking for? Feel free to add your own!
