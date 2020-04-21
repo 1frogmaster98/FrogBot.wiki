@@ -8,7 +8,7 @@
 
 ### 📔 [Command Reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference)
 
-### 🌟 [Premium](https://github.com/1frogmaster98/FrogBot/wiki/premium)
+### 🌟 [Premium](https://github.com/1frogmaster98/FrogBot/wiki/Premium-Features)
 
 ### ⁉ [Support](https://discord.gg/KebEUet)
 
