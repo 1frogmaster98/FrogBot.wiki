@@ -86,34 +86,6 @@
 
 `.suicide` - Kills yourself.
 
-## • Music
-
-### ○ Usable by Anyone
-
-`play [name or url]` - Plays a music track by either searching for it, or following a link.
-
-`pause` - Pauses the music.
-
-`resume` - Resumes the music.
-
-`search [name or url]` - Returns results and allows you to pick one.
-
-`skip` - Skips the current track.
-
-`queue` - Shows what is currently queue'd up.
-
-`remove [song]` - Removes a song from the queue.
-
-`volume [1-200]` - Sets the volume.
-
-`clear` - Clears the playlist.
-
-`leave` - Leaves the voice channel. CURRENTLY A TINY BIT BUGGY LOL.
-
-`loop` - Loops either a single song, or an entire playlist.
-
-`nowplaying` - Shows what is currently playing, try `np`.
-
 ## • Mod
 
 ### ○ Commands Requiring the "Moderator" Role in your Guild or Certain Permissions
