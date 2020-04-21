@@ -8,6 +8,8 @@
 
 ### 📔 [Command Reference](https://github.com/1frogmaster98/FrogBot/wiki/Command-Reference)
 
+### 🌟 [Premium](https://github.com/1frogmaster98/FrogBot/wiki/premium)
+
 ### ⁉ [Support](https://discord.gg/KebEUet)
 
 ### 🌐 [Website](http://discordfrogbot.xyz)
